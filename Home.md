@@ -2,7 +2,7 @@ Welcome to the bioreactor wiki!
 
 This is an Open Source project created by Denver Biolabs. Feel free to browse around for more information and learn about our design process. 
 
-A note about Denver Biolabs:
+A note about the Biotools group within Denver Biolabs:
 
 We are a group of DIYbio enthusiasts comprised of diverse and cross-disciplinary backgrounds in the biological sciences, computer science, data science, art, communication, citizen science, and high school students. We came together through passion for making the biological sciences and related technologies more accessible to everyone. Following this spirit, we aim to ensure that all of our projects are open source, shatter existing barriers for entry, and can be easily replicated by anyone with a tenacious spirit and appetite for DIY. 
 
